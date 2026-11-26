@@ -5,7 +5,7 @@
     "selfAuthorPrefixes": ["Кісіль", "Kisil"]
   },
   "source": "https://kisilmv.blogspot.com/p/blog-page_13.html",
-  "updated": "2026-11-06",
+  "updated": "2026-11-26",
   "types": {
     "article": "Статті у фахових виданнях і журналах",
     "conference": "Матеріали конференцій",
@@ -22,6 +22,25 @@
     "methodology": "Методика викладання англійської"
   },
   "publications": [
+    {
+      "id": "pub-67",
+      "sourceNo": 67,
+      "type": "conference",
+      "marked": false,
+      "authors": ["Кісіль М. В."],
+      "title": "Signal Words as a Fragment of the Linguistic Worldview of Risk: Grammatical Asymmetry of the English and Ukrainian Triads",
+      "container": "Актуальні проблеми філологічної науки та педагогічної практики",
+      "containerInfo": "матеріали XI Міжнар. наук.-практ. конф.",
+      "event": "м. Дніпро, 26–27 листоп. 2026 р.",
+      "responsibility": "упоряд. Н. А. Сафонова",
+      "places": [{ "city": "Дніпро", "publisher": "ЛІРА" }],
+      "year": 2026,
+      "pages": "98–102",
+      "doi": null,
+      "url": null,
+      "language": ["en"],
+      "topics": ["translation", "terminology"]
+    },
     {
       "id": "pub-66",
       "sourceNo": 66,
