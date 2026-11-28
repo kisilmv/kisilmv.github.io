@@ -442,7 +442,7 @@ window.LESSON = {
    "poll": true,
    "kicker": "Two emails · Vote",
    "needs": [],
-   "prompt": "You built an app on this website’s data. Which company would you trust?",
+   "prompt": "<span style=\"display:block;border:1px solid var(--line);background:var(--surface-2);border-radius:12px;padding:5px 9px;margin-bottom:6px;font-size:.62em;line-height:1.38;font-weight:400;color:var(--ink);text-align:left\"><b style=\"color:var(--ink-2)\">Email A:</b> Starting July 1, access to our data is paid. Apps that don’t pay will be switched off.</span><span style=\"display:block;border:1px solid var(--line);background:var(--surface-2);border-radius:12px;padding:5px 9px;margin-bottom:6px;font-size:.62em;line-height:1.38;font-weight:400;color:var(--ink);text-align:left\"><b style=\"color:var(--ink-2)\">Email B:</b> We’re writing to let you know about a change. Starting January 1 — six months from today — large apps will need a paid plan. We understand this may be difficult, so free access will continue until then. Thank you for your patience.</span><span style=\"display:block;font-size:.82em;line-height:1.3\">Your app uses this website’s data. Which company would you trust?</span>",
    "options": [
     "the company behind email A",
     "the company behind email B",
@@ -455,7 +455,7 @@ window.LESSON = {
    "family": "genre",
    "kicker": "Two emails · Why?",
    "needs": [],
-   "prompt": "Which part of email B shows that the company <b>cares</b> about the reader?",
+   "prompt": "<span style=\"display:block;border:1px solid var(--line);background:var(--surface-2);border-radius:12px;padding:5px 9px;margin-bottom:6px;font-size:.62em;line-height:1.38;font-weight:400;color:var(--ink);text-align:left\"><b style=\"color:var(--ink-2)\">Email B:</b> We’re writing to let you know about a change. Starting January 1 — six months from today — large apps will need a paid plan. We understand this may be difficult, so free access will continue until then. Thank you for your patience.</span><span style=\"display:block;font-size:.76em;line-height:1.3\">Which part shows that the company <b>cares</b> about the reader?</span>",
    "options": [
     "We understand this may be difficult",
     "large apps will need a paid plan",
@@ -514,7 +514,7 @@ window.LESSON = {
     "a provider",
     "a client"
    ],
-   "prompt": "In the story, who is who? Match each name (1–3). One option (a–d) is extra.",
+   "prompt": "<span style=\"display:block;border:1px solid var(--line);background:var(--surface-2);border-radius:12px;padding:7px 10px;margin-bottom:9px;font-size:.85em;line-height:1.45;font-weight:400;color:var(--ink);text-align:left\">Apollo, an iPhone app, gets Reddit’s posts through Reddit’s API. Many of Apollo’s users paid for its premium version.</span>Who is who? Match each name (1–3). One option (a–d) is extra.",
    "left": [
     "Reddit",
     "Apollo",
@@ -534,7 +534,7 @@ window.LESSON = {
    "kicker": "Breaking the Contract · Check 1/10",
    "needs": [],
    "instruction": "One word from the text.",
-   "prompt": "Every API is a ___ about how such a conversation will go.",
+   "prompt": "<span style=\"display:block;border:1px solid var(--line);background:var(--surface-2);border-radius:12px;padding:7px 10px;margin-bottom:9px;font-size:.67em;line-height:1.45;font-weight:400;color:var(--ink);text-align:left\"><span style=\"display:block;font-size:.82em;color:var(--ink-2);margin-bottom:2px\">From the text · 1/10</span>Every API is a promise about how such a conversation will go: what you may ask for, how to ask, and what you will get.</span>In other words, an API tells both sides what to expect. It is a ___.",
    "placeholder": "one word"
   },
   {
@@ -572,7 +572,7 @@ window.LESSON = {
    "family": "define",
    "kicker": "Breaking the Contract · Check 2/10",
    "needs": [],
-   "prompt": "Which word in 2/10 means “the answer that comes back”?",
+   "prompt": "<span style=\"display:block;border:1px solid var(--line);background:var(--surface-2);border-radius:12px;padding:7px 10px;margin-bottom:9px;font-size:.68em;line-height:1.45;font-weight:400;color:var(--ink);text-align:left\"><span style=\"display:block;font-size:.82em;color:var(--ink-2);margin-bottom:2px\">From the text · 2/10</span>The client sends a request — GET to read data, POST to create it, DELETE to remove it — and the server returns a response with a short status code and the data.</span><span style=\"display:block;font-size:.82em;line-height:1.3\">Which word in the text means “the answer that comes back”?</span>",
    "options": [
     "request",
     "response",
@@ -1407,7 +1407,7 @@ window.LESSON = {
    "family": "detail",
    "kicker": "Breaking the Contract · Check 6/10",
    "needs": [],
-   "instruction": "One word from the text.",
+   "instruction": "One word.",
    "prompt": "A client may ask for up to 100 posts at a time, but it does not ___ to.",
    "placeholder": "one word"
   },
@@ -1449,8 +1449,8 @@ window.LESSON = {
    "family": "detail",
    "kicker": "Breaking the Contract · Check 7/10",
    "needs": [],
-   "instruction": "One word from the text.",
-   "prompt": "Such a change is called a ___ change, and good API teams take it seriously.",
+   "instruction": "One word.",
+   "prompt": "A provider renames the field “price”, and thousands of old apps stop working overnight. Such a change is called a ___ change.",
    "placeholder": "one word"
   },
   {
@@ -1764,7 +1764,7 @@ window.LESSON = {
    "kicker": "Breaking the Contract · Check 10/10",
    "needs": [],
    "instruction": "One word from the text.",
-   "prompt": "An API is not just code: it is a ___ with people.",
+   "prompt": "<span style=\"display:block;border:1px solid var(--line);background:var(--surface-2);border-radius:12px;padding:7px 10px;margin-bottom:9px;font-size:.67em;line-height:1.45;font-weight:400;color:var(--ink);text-align:left\"><span style=\"display:block;font-size:.82em;color:var(--ink-2);margin-bottom:2px\">From the text · 10/10</span>And remember that an API is not just code: it is a contract with people who have built their work on top of yours.</span>People build their apps on your API, so your API is like a signed agreement with them: a ___.",
    "placeholder": "one word"
   },
   {
@@ -2042,10 +2042,10 @@ window.LESSON = {
    "type": "content",
    "reveal": true,
    "kicker": "Saying it well · The phrases",
-   "title": "Five phrases from email B",
+   "title": "Five polite phrases",
    "items": [
-    "<span style=\"display:block;font-size:17px;line-height:1.45;background:var(--accent-soft);border-radius:10px;padding:5px 10px\"><b>We’re writing to let you know that …</b><br><b>Starting</b> + date, …<br><b>Please note that …</b><br><b>We understand this may …</b><br><b>Thank you for your patience.</b></span>",
-    "<span class=\"muted\" style=\"font-size:15px;line-height:1.35\">patience — терпіння · Please note — зверніть увагу</span>"
+    "<span style=\"display:block;border:1px solid var(--line);background:var(--surface-2);border-radius:12px;padding:7px 10px;font-size:15px;line-height:1.42\"><span style=\"display:block;font-size:13px;color:var(--ink-2);margin-bottom:2px\">Email B</span><b>We’re writing to let you know</b> about a change. <b>Starting</b> January 1 — six months from today — large apps will need a paid plan. <b>We understand this may</b> be difficult, so free access will continue until then. <b>Thank you for your patience.</b></span>",
+    "<span style=\"display:block;font-size:17px;line-height:1.45;background:var(--accent-soft);border-radius:10px;padding:5px 10px\"><b>We’re writing to let you know that …</b><br><b>Starting</b> + date, …<br><b>Please note that …</b><br><b>We understand this may …</b><br><b>Thank you for your patience.</b></span><span class=\"muted\" style=\"display:block;font-size:14px;line-height:1.35;margin-top:6px\">Four are in email B; <b>Please note that …</b> is one more · patience — терпіння · Please note — зверніть увагу</span>"
    ]
   },
   {
@@ -2164,7 +2164,7 @@ window.LESSON = {
    "title": "Make it polite",
    "format": "paraphrase",
    "items": [
-    "<span class=\"muted\" style=\"font-size:15px;line-height:1.35\">One student per line: say it again politely.</span>",
+    "<span class=\"muted\" style=\"font-size:15px;line-height:1.35\">Email A in full. One student per line: say it again politely.</span>",
     "<span style=\"display:block;font-size:18px;line-height:1.45\">❌ 1. “Starting July 1, access to our data is paid.”<br>❌ 2. “You have one month.”<br>❌ 3. “Apps that don’t pay will be switched off.”<br>❌ 4. “Questions? Read the website.”</span>",
     "<span style=\"display:block;font-size:17px;line-height:1.45;background:var(--accent-soft);border-radius:10px;padding:5px 10px\">We’re writing to let you know that … · Please note that … · We understand this may … · If you have questions, … · Thank you for your patience.</span>"
    ]
