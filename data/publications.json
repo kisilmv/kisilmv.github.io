@@ -5,7 +5,7 @@
     "selfAuthorPrefixes": ["Кісіль", "Kisil"]
   },
   "source": "https://kisilmv.blogspot.com/p/blog-page_13.html",
-  "updated": "2026-11-26",
+  "updated": "2026-12-19",
   "types": {
     "article": "Статті у фахових виданнях і журналах",
     "conference": "Матеріали конференцій",
@@ -22,6 +22,25 @@
     "methodology": "Методика викладання англійської"
   },
   "publications": [
+    {
+      "id": "pub-71",
+      "sourceNo": 71,
+      "type": "conference",
+      "marked": false,
+      "authors": ["Кісіль М. В."],
+      "title": "Розмежування семантичних відношень між термінами: хибні кваліфікації та мовні тести",
+      "container": "Development of Education, Science and Business: Results 2026",
+      "containerInfo": "Proceedings of the International Scientific and Practical Internet Conference",
+      "event": "Dnipro, December 10–11, 2026",
+      "places": [{ "city": "Dnipro", "publisher": "FOP Marenichenko V. V." }],
+      "year": 2026,
+      "pagesPrefix": "P.",
+      "pages": "221–222",
+      "doi": null,
+      "url": null,
+      "language": ["uk"],
+      "topics": ["terminology", "translation"]
+    },
     {
       "id": "pub-70",
       "sourceNo": 70,
