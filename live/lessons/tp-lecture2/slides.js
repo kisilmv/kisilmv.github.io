@@ -154,7 +154,6 @@ window.LESSON = {
   {
    "id": "s03",
    "type": "content",
-   "reveal": true,
    "kicker": "Introduction",
    "title": "Keep Calm and Carry On",
    "items": [
@@ -166,7 +165,6 @@ window.LESSON = {
   {
    "id": "s04",
    "type": "content",
-   "reveal": true,
    "kicker": "Introduction",
    "title": "Five versions",
    "items": [
@@ -212,7 +210,6 @@ window.LESSON = {
   {
    "id": "s07",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "One verse, two translations",
    "items": [
@@ -238,7 +235,6 @@ window.LESSON = {
   {
    "id": "s08",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "What was kept, what was lost",
    "items": [
@@ -251,7 +247,6 @@ window.LESSON = {
   {
    "id": "s09",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "Two directions of faithfulness",
    "teaches": [
@@ -266,7 +261,6 @@ window.LESSON = {
   {
    "id": "s10",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "You do it every day",
    "teaches": [
@@ -297,7 +291,6 @@ window.LESSON = {
   {
    "id": "s11",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "Neither way is always right",
    "teaches": [
@@ -313,7 +306,6 @@ window.LESSON = {
   {
    "id": "s12",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "One idea, two names",
    "items": [
@@ -324,7 +316,6 @@ window.LESSON = {
   {
    "id": "s13",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "Equal in what?",
    "teaches": [
@@ -338,7 +329,6 @@ window.LESSON = {
   {
    "id": "s14",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One · Connotative",
    "title": "Slim or skinny?",
    "teaches": [
@@ -354,7 +344,6 @@ window.LESSON = {
   {
    "id": "s15",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One · Text-normative",
    "title": "What the medicine box says",
    "teaches": [
@@ -381,7 +370,6 @@ window.LESSON = {
   {
    "id": "s16",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One · Denotative or pragmatic",
    "title": "How tall is he?",
    "teaches": [
@@ -424,7 +412,6 @@ window.LESSON = {
   {
    "id": "s17",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "Two warnings about names",
    "teaches": [
@@ -439,7 +426,6 @@ window.LESSON = {
   {
    "id": "s18",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "What comes first?",
    "teaches": [
@@ -453,7 +439,6 @@ window.LESSON = {
   {
    "id": "s19",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "The poster: a first answer",
    "items": [
@@ -464,7 +449,6 @@ window.LESSON = {
   {
    "id": "s20",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "Not everybody agrees",
    "items": [
@@ -493,21 +477,32 @@ window.LESSON = {
   {
    "id": "s23",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "The verb with the most meanings",
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">2011: the editors of the <i>Oxford English Dictionary</i> finish revising one short verb.</span>",
     "<span style=\"display:block;text-align:center;font-size:64px;font-weight:800;line-height:1.1;color:var(--accent)\">645</span><span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">different senses, more than any other word in the dictionary</span>",
-    "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">The verb is <b>run</b>.</span>"
+    "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">Which verb is it?</span>"
+   ]
+  },
+  {
+   "id": "s24q",
+   "type": "content",
+   "kicker": "Question Two",
+   "title": "The verb is run: four sentences",
+   "items": [
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">1. She <b>runs</b> five kilometers every morning.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">2. He <b>runs</b> a small company.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">3. The meeting <b>ran late</b>.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">4. My nose is <b>running</b>.</span>",
+    "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">How would you say them in Ukrainian?</span>"
    ]
   },
   {
    "id": "s24",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
-   "title": "Run in four sentences",
+   "title": "Run in Ukrainian: four different words",
    "teaches": [
     "concept: context chooses"
    ],
@@ -544,7 +539,6 @@ window.LESSON = {
   {
    "id": "s25",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "The unit of translation",
    "teaches": [
@@ -560,7 +554,6 @@ window.LESSON = {
   {
    "id": "s26",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "Four sizes of a unit",
    "items": [
@@ -571,13 +564,24 @@ window.LESSON = {
    ]
   },
   {
-   "id": "s27",
+   "id": "s27q",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "The same in the other direction",
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The verb <b>сісти</b> has no single English equivalent.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">1. Телефон <b>сів</b>.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">2. <b>Сідай</b> у потяг.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">3. Сонце <b>сіло</b>.</span>",
+    "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">How would you say them in English?</span>"
+   ]
+  },
+  {
+   "id": "s27",
+   "type": "content",
+   "kicker": "Question Two",
+   "title": "Сісти: three English verbs",
+   "items": [
     "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:18px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Ukrainian</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">English</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">Телефон <b>сів</b>.</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">My phone <b>died</b>.</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>Сідай</b> у потяг.</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>Get on</b> the train.</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">Сонце <b>сіло</b>.</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">The sun has <b>set</b>.</td></tr></table>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The unit = the verb <b>together with its neighbors</b>.</span>"
    ]
@@ -585,7 +589,6 @@ window.LESSON = {
   {
    "id": "s28",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "Three habits",
    "teaches": [
@@ -614,7 +617,6 @@ window.LESSON = {
   {
    "id": "s29",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "Two kinds of correspondence",
    "teaches": [
@@ -630,7 +632,6 @@ window.LESSON = {
   {
    "id": "s30",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "And the dictionary?",
    "teaches": [
@@ -644,7 +645,6 @@ window.LESSON = {
   {
    "id": "s31",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "A test you can use",
    "teaches": [
@@ -715,7 +715,6 @@ window.LESSON = {
   {
    "id": "s35",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three",
    "title": "A sign on a bench",
    "items": [
@@ -727,7 +726,6 @@ window.LESSON = {
   {
    "id": "s36",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three",
    "title": "What a model is",
    "teaches": [
@@ -743,7 +741,6 @@ window.LESSON = {
   {
    "id": "s37",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three",
    "title": "Three stages",
    "teaches": [
@@ -758,7 +755,6 @@ window.LESSON = {
   {
    "id": "s38",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Model one",
    "title": "Relying on language rules",
    "teaches": [
@@ -787,7 +783,6 @@ window.LESSON = {
   {
    "id": "s39",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Model two",
    "title": "Relying on the situation",
    "teaches": [
@@ -802,7 +797,6 @@ window.LESSON = {
   {
    "id": "s40",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three",
    "title": "Rule or situation?",
    "teaches": [
@@ -817,7 +811,6 @@ window.LESSON = {
   {
    "id": "s41",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Model three",
    "title": "Relying on the reader",
    "teaches": [
@@ -834,7 +827,6 @@ window.LESSON = {
   {
    "id": "s42",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three",
    "title": "A Super Bowl party",
    "items": [
@@ -875,7 +867,6 @@ window.LESSON = {
   {
    "id": "s43",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three",
    "title": "Three lenses, not three schools",
    "items": [
@@ -886,7 +877,6 @@ window.LESSON = {
   {
    "id": "s44",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three",
    "title": "Be careful with “transformational”",
    "items": [
@@ -916,7 +906,6 @@ window.LESSON = {
   {
    "id": "s47",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four",
    "title": "Where did three words go?",
    "items": [
@@ -929,7 +918,6 @@ window.LESSON = {
   {
    "id": "s48",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four",
    "title": "What a transformation is",
    "teaches": [
@@ -945,7 +933,6 @@ window.LESSON = {
   {
    "id": "s49",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four · What changed?",
    "title": "Inner transformation",
    "teaches": [
@@ -961,7 +948,6 @@ window.LESSON = {
   {
    "id": "s50",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four · What changed?",
    "title": "Outer transformation",
    "teaches": [
@@ -989,7 +975,6 @@ window.LESSON = {
   {
    "id": "s51",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four · Why did it change?",
    "title": "Obligatory: the language requires it",
    "teaches": [
@@ -1005,7 +990,6 @@ window.LESSON = {
   {
    "id": "s52",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four · Why did it change?",
    "title": "Optional: the translator chooses it",
    "teaches": [
@@ -1021,7 +1005,6 @@ window.LESSON = {
   {
    "id": "s53",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four",
    "title": "Impossible or only weaker?",
    "teaches": [
@@ -1075,7 +1058,6 @@ window.LESSON = {
   {
    "id": "s55",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four",
    "title": "Where the border blurs",
    "items": [
@@ -1130,7 +1112,6 @@ window.LESSON = {
   {
    "id": "s59",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five",
    "title": "A four-word sign",
    "items": [
@@ -1141,7 +1122,6 @@ window.LESSON = {
   {
    "id": "s60",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five · Device one",
    "title": "Transposition",
    "teaches": [
@@ -1157,7 +1137,6 @@ window.LESSON = {
   {
    "id": "s61",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five · Device one",
    "title": "A warning about the term",
    "items": [
@@ -1168,7 +1147,6 @@ window.LESSON = {
   {
    "id": "s62",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five · Device two",
    "title": "Replacement",
    "teaches": [
@@ -1197,7 +1175,6 @@ window.LESSON = {
   {
    "id": "s63",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five · Devices three and four",
    "title": "Addition and omission",
    "teaches": [
@@ -1213,7 +1190,6 @@ window.LESSON = {
   {
    "id": "s64",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five",
    "title": "Larger relatives and double names",
    "items": [
@@ -1226,7 +1202,6 @@ window.LESSON = {
   {
    "id": "s65",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five · Device five",
    "title": "Descriptive translation",
    "teaches": [
@@ -1258,7 +1233,6 @@ window.LESSON = {
   {
    "id": "s66",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five · Device six",
    "title": "Antonymic translation",
    "teaches": [
@@ -1285,7 +1259,6 @@ window.LESSON = {
   {
    "id": "s67",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five",
    "title": "Why turn it around?",
    "items": [
@@ -1323,11 +1296,20 @@ window.LESSON = {
    "family": "label"
   },
   {
-   "id": "s68",
+   "id": "s68q",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five · The strongest case",
    "title": "One proverb, the whole toolbox",
+   "items": [
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>Не спитавши броду, не лізь у воду</b><br><span class=\"muted\">брід = a ford, a place to cross a river on foot</span></span>",
+    "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">Which English proverb gives the same advice?</span>"
+   ]
+  },
+  {
+   "id": "s68",
+   "type": "content",
+   "kicker": "Question Five · The strongest case",
+   "title": "What happened to the proverb",
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>Не спитавши броду, не лізь у воду</b><br><span class=\"muted\">брід = a ford, a place to cross a river on foot</span></span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>Look before you leap</b> <span class=\"muted\">leap = jump</span></span>",
@@ -1341,9 +1323,7 @@ window.LESSON = {
    "kicker": "Question Five · The strongest case",
    "title": "Is it unfaithful?",
    "items": [
-    "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\"><b>No.</b></span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The same <b>advice</b><br>The same <b>genre</b>: a proverb<br>The same <b>force</b> of a well-known saying</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Almost everything in the form changed, and <b>every change can be named</b>.</span>"
+    "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\"><b>No.</b></span><span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The same <b>advice</b><br>The same <b>genre</b>: a proverb<br>The same <b>force</b> of a well-known saying</span><span style=\"display:block;height:10px\"></span><span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Almost everything in the form changed, and <b>every change can be named</b>.</span>"
    ]
   },
   {
@@ -1381,7 +1361,6 @@ window.LESSON = {
   {
    "id": "s72",
    "type": "content",
-   "reveal": true,
    "kicker": "Summing up",
    "title": "Five reasons: 1–4",
    "items": [
@@ -1392,9 +1371,21 @@ window.LESSON = {
    ]
   },
   {
+   "id": "s73q",
+   "type": "content",
+   "kicker": "Summing up",
+   "title": "Reason five: which tools?",
+   "items": [
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Keep Calm and Carry On</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">1. <b>Спокійно,</b> працюємо далі.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">2. <b>Без паніки!</b> Робимо своє.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">3. <b>Не панікуй</b>, роби своє.</span>",
+    "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">Which devices do you see?</span>"
+   ]
+  },
+  {
    "id": "s73",
    "type": "content",
-   "reveal": true,
    "kicker": "Summing up",
    "title": "Reason five: the tools",
    "items": [
