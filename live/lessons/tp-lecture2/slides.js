@@ -654,7 +654,7 @@ window.LESSON = {
     "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">Can I give the correct equivalent <b>before I see the sentence</b>?</span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">YES</span>three → три<br><i>language level: the dictionary is enough</i></span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">NO</span>run → ?<br><i>speech level: only the textual equivalent</i></span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Lecture 1: a river <b>bank</b> (берег), a <b>Christmas tree</b> on a well (фонтанна арматура). The mistakes stopped at the dictionary.</span>"
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Lecture 1: a river <b>bank</b> (берег), a <b>Christmas tree</b> on a well (фонтанна ялинка). The mistakes stopped at the dictionary.</span>"
    ]
   },
   {
