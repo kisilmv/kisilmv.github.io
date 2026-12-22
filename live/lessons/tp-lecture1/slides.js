@@ -38,7 +38,7 @@ window.LESSON = {
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">🎮 A game that exists only in Japanese</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">🏥 A foreign patient who needs help right now</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Contact with other languages gave us new <b>words</b>: стрімер, лайфхак</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Translations gave us <b>expressions</b>: троянський кінь, час&nbsp;– гроші</span>"
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Translations gave us <b>expressions</b>: троянський кінь, бути чи не бути</span>"
    ]
   },
   {
@@ -194,7 +194,7 @@ window.LESSON = {
    ],
    "items": [
     "<svg viewBox=\"0 0 300 98\" style=\"display:block;width:100%\" role=\"img\" aria-label=\"A line from translation to a new work\"><line x1=\"16\" y1=\"46\" x2=\"284\" y2=\"46\" stroke=\"var(--accent)\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"22\" cy=\"46\" r=\"9\" fill=\"var(--ok)\"/><circle cx=\"222\" cy=\"46\" r=\"9\" fill=\"var(--accent)\"/><circle cx=\"279\" cy=\"46\" r=\"9\" fill=\"var(--no)\"/><g font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"12\" y=\"26\">translation</text><text x=\"222\" y=\"26\" text-anchor=\"middle\">free adaptation</text></g><g font-size=\"13\" fill=\"var(--ink-2)\"><text x=\"12\" y=\"74\">keeps the content</text><text x=\"12\" y=\"91\">as fully as possible</text><text x=\"288\" y=\"74\" text-anchor=\"end\">a new work: borrows</text><text x=\"288\" y=\"91\" text-anchor=\"end\">only an idea or a plot</text></g></svg>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>free adaptation</b> <span class=\"muted\">/ˌfriː ˌædæpˈteɪʃn/</span><br>вільна переробка, перелицювання</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>free adaptation</b> <span class=\"muted\">/ˌfriː ˌædæpˈteɪʃn/</span><br>вільна переробка (зокрема перелицювання)</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">It keeps the plot or the main idea, but changes the world, the characters or the message.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Kotliarevskyi’s <i>Eneida</i> · Franko’s <i>Lys Mykyta</i> (1890), from an old tale of Reynard the Fox</span>"
    ]
@@ -211,8 +211,8 @@ window.LESSON = {
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>rehash</b> <span class=\"muted\">/ˈriːhæʃ/</span><br>переробка, переказ чужого тексту без нового змісту</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">A free adaptation creates <b>a new work on an old plot</b>. A rehash only dresses <b>old content in new words</b>.</span>",
-    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">MAY</span>change the <b>words</b> of the original (and often must)</span>",
-    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">MAY NOT</span>change the <b>content</b>: what the text says and what it does to its reader</span>"
+    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">MAY</span>change the <b>words</b> (and often must), sometimes a detail</span>",
+    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">MAY NOT</span>change the <b>work itself</b>: its world, characters or message</span>"
    ]
   },
   {
@@ -247,7 +247,7 @@ window.LESSON = {
    "title": "What translation gives to a language",
    "items": [
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">INTO UKRAINIAN</span>new words from contact<br><i>стрімер, хештег, лайфхак</i></span>",
-    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">INTO UKRAINIAN</span>expressions from translated texts<br><i>бачити порошинку в чужому оці · троянський кінь · той сміється найкраще, хто сміється останнім</i></span>",
+    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">INTO UKRAINIAN</span>expressions from translated texts<br><i>бачити порошинку в чужому оці · троянський кінь · бути чи не бути</i></span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">INTO ENGLISH</span>Since 2019, the Associated Press and other major media write <b>Kyiv</b>.<br><i>hryvnia, Maidan, varenyky</i></span>"
    ]
   },
@@ -282,7 +282,7 @@ window.LESSON = {
    "items": [
     "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">Translation conveys the <b>content</b> of a text in one language by means of another language.</span>",
     "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">Content = what the text <b>says</b> + what it <b>does</b> to its reader.</span>",
-    "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">Content changed → a <b>free adaptation</b>, not a translation.</span>"
+    "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">The world, the characters or the message changed → a <b>free adaptation</b>, not a translation.</span>"
    ]
   },
   {
@@ -326,7 +326,7 @@ window.LESSON = {
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The tree in the middle of the garden is called <b>Фікус</b>.</span>",
     "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">«…ми тому й прозвали його <b>Фі-Кус</b>, що він <b>куса</b>ється»</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">It does not bark; it <b>bites</b>. The branches have disappeared.</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Not one word of the original survived.</span>"
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">There is still a tree, but not one word of the joke survived.</span>"
    ]
   },
   {
@@ -337,7 +337,7 @@ window.LESSON = {
     "concept: sense not form"
    ],
    "kicker": "Think first",
-   "prompt": "Not one word survived. Is it still a good translation?",
+   "prompt": "Not one word of the joke survived. Is it still a good translation?",
    "options": [
     "No: a good translation keeps the words",
     "No: the tree must bark",
@@ -369,10 +369,10 @@ window.LESSON = {
     "concept: faithful translation"
    ],
    "items": [
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>Saint Jerome</b>, about 395, translator of the Bible into Latin:</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">About 395, <b>Saint Jerome</b> on his translations from Greek, except the Bible:</span>",
     "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">“not word for word, but <b>sense for sense</b>”</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>faithful translation</b> <span class=\"muted\">/ˈfeɪθfl trænzˈleɪʃn/</span><br>вірний, достовірний, адекватний переклад</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Words, grammar and even images may change. The content and its effect must stay.</span>"
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Words, grammar and even images may change. The sense and its effect must stay.</span>"
    ]
   },
   {
@@ -386,7 +386,7 @@ window.LESSON = {
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>equivalence</b> <span class=\"muted\">/ɪˈkwɪvələns/</span><br>еквівалентність</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">A relation of <b>equal value</b> between a unit of the source language and a unit of the target language: the same meaning in the same context.</span>",
-    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:17px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Sometimes it is easy</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\"></th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">democracy</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">демократія</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">professors and students</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">професори й студенти</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">a black cat</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">чорний кіт</td></tr></table>"
+    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:17px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Sometimes it is easy</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\"></th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">democracy</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">демократія</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">red wine</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">червоне вино</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">a black cat</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">чорний кіт</td></tr></table>"
    ]
   },
   {
@@ -410,7 +410,7 @@ window.LESSON = {
     "concept: change of form"
    ],
    "items": [
-    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">English</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">✗ keeps the words</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">✓ keeps the sense</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">to take measures</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">брати міри</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>вживати заходів</b></td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">siblings</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">—</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>брати й сестри</b></td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">it’s raining cats and dogs</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">йде дощ з котів і собак</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>ллє як з відра</b></td></tr></table>",
+    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">English</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">✗ keeps the words</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">✓ keeps the sense</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">to take measures</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">брати міри</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>вживати заходів</b></td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">toes</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">—</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>пальці на ногах</b></td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">it’s raining cats and dogs</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">йде дощ з котів і собак</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>ллє як з відра</b></td></tr></table>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Different pictures, the same situation: very heavy rain.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">«Дощ з котів і собак» sounds like a horror film.</span>"
    ]
@@ -419,11 +419,11 @@ window.LESSON = {
    "id": "s26",
    "type": "content",
    "kicker": "Question Two",
-   "title": "Film titles: the form goes further",
+   "title": "Film titles: the translator goes further",
    "items": [
     "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:17px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Film</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">✗</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">✓ in Ukraine</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><i>Frozen</i></td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">Замерзла, Заморожене</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>Крижане серце</b></td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><i>Inside Out</i></td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">Навиворіт</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>Думками навиворіт</b></td></tr></table>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The new titles say what the film is <b>really about</b>: a frozen heart that has to melt; a story inside someone’s thoughts.</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Keeping the form would <b>destroy the sense</b>.</span>"
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The first <b>names the theme</b>: a frozen heart that has to melt. The second <b>adds a word</b>: the story is inside someone’s thoughts.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">A title must bring people to the movie theater, so the <b>effect</b> comes first.</span>"
    ]
   },
   {
@@ -437,7 +437,7 @@ window.LESSON = {
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>absolute equivalence</b> <span class=\"muted\">/ˌæbsəˈluːt ɪˈkwɪvələns/</span><br>абсолютна еквівалентність</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Equal in everything at once: sense, form, sound, length, images.</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Possible only in simple cases: <b>acre → акр</b></span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Only simple terms come close to it: <b>atom → атом</b></span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Languages <b>divide the world differently</b>, so something always changes. The translator must <b>choose</b> what to keep, and the first thing is the sense.</span>"
    ]
   },
@@ -522,9 +522,8 @@ window.LESSON = {
    ],
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>literal translation</b> <span class=\"muted\">/ˈlɪtərəl trænzˈleɪʃn/</span><br>буквальний переклад</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>International</b> parts keep their shape <b>and</b> meaning:<br>anti-virus → <b>анти-вірус</b>, ex-president → <b>екс-президент</b> <span class=\"muted\">(hyphens only show the parts)</span></span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>calque</b> <span class=\"muted\">/kælk/</span><br>калька: native parts, the same meaning</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>sky + scraper → хмаро + чос</b>: copied in meaning, not in shape</span>"
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>International</b> parts keep their shape <b>and</b> meaning:<br>antivirus → <b>антивірус</b>, thermometer → <b>термометр</b>, ex-president → <b>експрезидент</b></span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>calque</b> <span class=\"muted\">/kælk/</span><br>калька: native parts, the same meaning</span><span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>international → міжнародний</b><br>inter- = між-, national = народний</span>"
    ]
   },
   {
@@ -552,8 +551,20 @@ window.LESSON = {
    ],
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>transcription</b> <span class=\"muted\">/trænˈskrɪpʃn/</span><br>транскрипція: follows the <b>sound</b></span><span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>transliteration</b> <span class=\"muted\">/trænzˌlɪtəˈreɪʃn/</span><br>транслітерація: follows the <b>letters</b></span>",
-    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Name</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">By letters</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">By sound</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">Shakespeare</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><span style=\"color:var(--no)\">✗ Шакеспеаре</span></td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><span style=\"color:var(--ok)\">✓ Шекспір</span></td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">Leicester</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><span style=\"color:var(--no)\">✗ Лейцестер</span></td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><span style=\"color:var(--ok)\">✓ Лестер</span></td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">Харків</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><span style=\"color:var(--ok)\">✓ Kharkiv</span></td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"></td></tr></table>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">English names → usually by sound. Ukrainian names → letter by letter.</span>"
+    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:16.5px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Name</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">By letters</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">By sound</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">Sean Penn</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><span style=\"color:var(--no)\">✗ Сеан</span></td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><span style=\"color:var(--ok)\">✓ Шон</span></td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">Michigan</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><span style=\"color:var(--ok)\">✓ Мічиган</span></td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><span style=\"color:var(--no)\">✗ Мішиган</span></td></tr></table>",
+    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">TEST</span>Find a place where sound and spelling <b>disagree</b>. Which one did the Ukrainian form keep?</span>"
+   ]
+  },
+  {
+   "id": "s35b",
+   "type": "content",
+   "kicker": "Question Three · Way one",
+   "title": "Names: which way?",
+   "items": [
+    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">INTO UKRAINIAN</span>usually by <b>sound</b><br><i>Leicester City → Лестер Сіті, not Лейцестер Сіті</i></span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Letters leave a trace: in England the final <b>r</b> is silent, but we write <b>р</b>.</span>",
+    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">INTO ENGLISH</span>by <b>letters</b>: an official rule, Resolution No. 55<br><i>Олександр → Oleksandr, Харків → Kharkiv</i></span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">streamer → <b>стрімер</b> → стрімерка<br><span class=\"muted\">a Ukrainian suffix: the word now lives by Ukrainian grammar</span></span>"
    ]
   },
   {
@@ -566,7 +577,7 @@ window.LESSON = {
    ],
    "items": [
     "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">Does each Ukrainian part <b>look like</b> the English part <b>and mean</b> the same?</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>анти-вірус</b>: yes, yes → <b>literal translation</b></span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>антивірус</b> = анти + вірус: yes, yes → <b>literal translation</b></span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>дед-лайн</b>: looks alike, but means nothing in Ukrainian → <b>transcoding</b></span>"
    ]
   },
@@ -584,8 +595,8 @@ window.LESSON = {
    "left": [
     "ex-minister → ексміністр",
     "Billie Eilish → Біллі Айліш",
-    "Полтава → Poltava",
-    "skyscraper → хмарочос"
+    "Юрій → Yurii",
+    "supernatural → над­природний"
    ],
    "right": [
     "calque",
@@ -605,7 +616,7 @@ window.LESSON = {
     "concept: false friends"
    ],
    "items": [
-    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">LITERAL</span>fails on <b>meaning</b>: false friends of the translator<br><i>accurate = точний, not акуратний<br>magazine = журнал, not магазин</i></span>",
+    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">LITERAL</span>fails on <b>meaning</b>: false friends of the translator<br><i>a sympathetic friend = чуйний, not симпатичний</i></span><span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Whole words deceive too:<br><i>accurate = точний, magazine = журнал</i></span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">TRANSCODING</span>fails on <b>form</b><br><i>Лейцестер Сіті: no fan will recognize it</i></span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>The rules</b><br>into Ukrainian: Ukrainian Orthography<br>into English: Resolution No. 55 (2010)</span>"
    ]
@@ -629,7 +640,7 @@ window.LESSON = {
     "concept: verbal translation"
    ],
    "items": [
-    "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>verbal translation</b> <span class=\"muted\">/ˈvɜːrbl trænzˈleɪʃn/</span><br>пословний переклад (передача окремого слова)</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>verbal translation</b> <span class=\"muted\">/ˈvɜːrbl trænzˈleɪʃn/</span><br>послівний переклад (передача окремого слова)</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Conveys the <b>dictionary meaning</b> of one word with a native word:<br><b>cliff → скеля · weekend → вихідні</b></span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">A dictionary is a huge collection of verbal translations: <b>bank → банк, берег, мілина</b></span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">⚠ <i>Verbal</i> here = “of a single word”, <b>not</b> “spoken”.</span>"
@@ -708,9 +719,9 @@ window.LESSON = {
    ],
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>interlinear translation</b> <span class=\"muted\">/ˌɪntərˈlɪniər/</span><br>підрядковий переклад</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The <b>full content</b> of a sentence or a passage, exactly. The structure changes <b>freely</b>.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The <b>full content</b>, exactly. The structure changes <b>freely</b>.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">My phone is being repaired.<br><span style=\"color:var(--no)\">✗ Мій телефон є ремонтований</span><br><span style=\"color:var(--ok)\">✓ Мій телефон зараз ремонтують</span></span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Who took my charger? → Хто <b>взяв</b> мою зарядку? / Хто <b>це</b> взяв мою зарядку?</span>"
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">I look forward to hearing from you.<br><span style=\"color:var(--no)\">✗ Дивлюся вперед до слухання…</span><br><span style=\"color:var(--ok)\">✓ Я чекаю на вашу відповідь</span></span>"
    ]
   },
   {
@@ -751,7 +762,7 @@ window.LESSON = {
    ],
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>literary translation</b> <span class=\"muted\">/ˈlɪtəreri trænzˈleɪʃn/</span><br>літературний переклад: full content <b>+ style</b></span>",
-    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">LITERARY PROPER</span>texts without artistic aims<br><i>scientific articles, textbooks, business letters, documents</i></span>",
+    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">LITERARY PROPER</span>textbooks, business letters, documents<br><i>I look forward to hearing from you → З нетерпінням чекаю на Вашу відповідь</i></span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">LITERARY ARTISTIC</span>fiction and poetry: also images, rhythm, rhyme</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">⚠ In most English books: literature only.</span>"
    ]
@@ -765,7 +776,7 @@ window.LESSON = {
     "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">«Слово о полку Ігоревім»</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Word for word: <span style=\"color:var(--no)\">✗ A Word about Ihor’s Regiment</span></span>",
     "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:16px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Old word</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Not</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">But</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">слово</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">a word</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">a tale, a song</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">полк</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">a modern regiment</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">a military campaign, a host</td></tr></table>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Leonard Magnus, Oxford, 1915:<br><i>The Tale of the Armament of Igor</i></span>"
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">One English title in use today:<br><i>The Tale of Ihor’s Campaign</i></span>"
    ]
   },
   {
@@ -830,7 +841,7 @@ window.LESSON = {
    "items": [
     "<img src=\"lessons/tp-lecture1/nuremberg.jpg\" alt=\"Interpreters with headphones at the Nuremberg trials, 1946\" style=\"display:block;width:100%;height:140px;object-fit:cover;object-position:50% 8%;border-radius:12px;margin-bottom:8px\"><span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The leaders of Nazi Germany before an international tribunal: <b>four languages</b> in one courtroom.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Before: speak, pause, wait for the interpreter. Too slow.</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Now: about <b>600 headsets</b> from IBM. Turn the dial and hear your own language, almost at once.</span>"
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Now: IBM equipment, about <b>600 headsets</b>. Turn the dial: your own language, almost at once.</span>"
    ]
   },
   {
@@ -1054,8 +1065,8 @@ window.LESSON = {
    ],
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><i>Actual</i>, <i>sympathetic</i> and even <i>drilling mud</i> (буровий розчин) came back right.</span>",
-    "<img src=\"lessons/tp-lecture1/christmas-tree.jpg\" alt=\"A Christmas tree on a wellhead: a set of valves\" style=\"display:block;width:100%;height:150px;object-fit:cover;object-position:50% 30%;border-radius:12px;margin-bottom:8px\"><span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">But this is a <b>Christmas tree</b>: valves on top of a well, <b>фонтанна арматура</b>.<br><span class=\"muted\" style=\"font-size:12px\">Photo: Dexcel, Wikimedia Commons, public domain</span></span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The machine knew the <b>everyday</b> meaning and chose it: <span style=\"color:var(--no)\">✗ ялинка</span></span>"
+    "<img src=\"lessons/tp-lecture1/christmas-tree.jpg\" alt=\"A Christmas tree on a wellhead: a set of valves\" style=\"display:block;width:100%;height:120px;object-fit:cover;object-position:50% 30%;border-radius:12px;margin-bottom:8px\"><span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">But this is a <b>Christmas tree</b>: valves on top of a well, <b>фонтанна ялинка</b>.<br><span class=\"muted\" style=\"font-size:12px\">Photo: Dexcel, Wikimedia Commons, public domain</span></span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The machine gave only the <b>everyday</b> word: <span style=\"color:var(--no)\">✗ ялинка</span></span>"
    ]
   },
   {
@@ -1092,9 +1103,9 @@ window.LESSON = {
    "title": "Machines and wordplay",
    "items": [
     "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">Time flies like an arrow; fruit flies like a banana.</span>",
-    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:16.5px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Half</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">flies</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">like</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">first</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">moves fast (verb)</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">the same way as</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">second</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>insects</b> (noun)</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>love</b> (verb)</td></tr></table>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">DeepL: <span style=\"color:var(--no)\">✗ плодові мушки - як банан</span></span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">A pun lives in the <b>form</b> of words, like Carroll’s barking tree.</span>"
+    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:16.5px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Half</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">flies</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">like</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">first</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">moves fast (verb)</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">the same way as</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">second</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>insects</b> (noun)</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>enjoy</b> (verb)</td></tr></table>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">DeepL: <span style=\"color:var(--no)\">✗ плодові мушки — як банан</span></span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The machine recognized the insects but <b>missed the verb</b>.</span>"
    ]
   },
   {
@@ -1165,7 +1176,7 @@ window.LESSON = {
    "kicker": "Summing up",
    "title": "Five answers",
    "items": [
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>1</b> A process and a result. Content changed → a free adaptation.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>1</b> A process and a result. The work itself changed → a free adaptation.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>2</b> Faithful = keeps the sense and its effect on the reader.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>3</b> Five ways, each with its own unit.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>4</b> Many forms, one duty.</span>",
@@ -1189,7 +1200,7 @@ window.LESSON = {
    "title": "Key terms",
    "glossOnly": true,
    "items": [
-    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:16px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">English</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Ukrainian</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">translation (process; result)</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">переклад (процес; результат)</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">source language</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">мова оригіналу, вихідна мова</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">target language</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">мова перекладу, цільова мова</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">interpretation</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">усний переклад; інтерпретація, тлумачення</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">free adaptation</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">вільна переробка, перелицювання</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">calque</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">калька</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">rehash</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">переробка, переказ чужого тексту без нового змісту</td></tr></table>"
+    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:16px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">English</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Ukrainian</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">translation (process; result)</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">переклад (процес; результат)</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">source language</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">мова оригіналу, вихідна мова</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">target language</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">мова перекладу, цільова мова</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">interpretation</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">усний переклад; інтерпретація, тлумачення</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">free adaptation</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">вільна переробка (зокрема перелицювання)</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">calque</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">калька</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">rehash</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">переробка, переказ чужого тексту без нового змісту</td></tr></table>"
    ]
   },
   {
@@ -1209,7 +1220,7 @@ window.LESSON = {
    "title": "Key terms",
    "glossOnly": true,
    "items": [
-    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:16px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">English</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Ukrainian</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">transliteration</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">транслітерація</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">verbal translation</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">пословний переклад (передача окремого слова)</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">word-for-word translation</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">дослівний переклад (слово за словом у фразі, без зміни порядку)</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">interlinear translation</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">підрядковий переклад</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">literary translation</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">літературний переклад</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">consecutive interpreting</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">послідовний переклад</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">simultaneous interpreting</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">синхронний переклад</td></tr></table>"
+    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:16px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">English</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Ukrainian</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">transliteration</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">транслітерація</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">verbal translation</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">послівний переклад (передача окремого слова)</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">word-for-word translation</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">дослівний переклад (слово за словом у фразі, без зміни порядку)</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">interlinear translation</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">підрядковий переклад</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">literary translation</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">літературний переклад</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">consecutive interpreting</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">послідовний переклад</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">simultaneous interpreting</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">синхронний переклад</td></tr></table>"
    ]
   },
   {
