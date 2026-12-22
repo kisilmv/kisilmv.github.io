@@ -31,7 +31,6 @@ window.LESSON = {
   {
    "id": "s03",
    "type": "content",
-   "reveal": true,
    "kicker": "Introduction",
    "title": "One day without translation",
    "items": [
@@ -58,7 +57,6 @@ window.LESSON = {
   {
    "id": "s04",
    "type": "content",
-   "reveal": true,
    "kicker": "Introduction",
    "title": "The paradox",
    "items": [
@@ -88,7 +86,6 @@ window.LESSON = {
   {
    "id": "s07",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "The Eneida, 1798",
    "items": [
@@ -116,7 +113,6 @@ window.LESSON = {
   {
    "id": "s08",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "Same story, new world",
    "teaches": [
@@ -131,7 +127,6 @@ window.LESSON = {
   {
    "id": "s09",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "One word, several meanings",
    "teaches": [
@@ -162,7 +157,6 @@ window.LESSON = {
   {
    "id": "s10",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "What translation is",
    "teaches": [
@@ -178,7 +172,6 @@ window.LESSON = {
   {
    "id": "s11",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "Translation and interpretation",
    "teaches": [
@@ -194,7 +187,6 @@ window.LESSON = {
   {
    "id": "s12",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "Where translation ends",
    "teaches": [
@@ -210,7 +202,6 @@ window.LESSON = {
   {
    "id": "s13",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "Rehash, and the translator’s border",
    "teaches": [
@@ -252,7 +243,6 @@ window.LESSON = {
   {
    "id": "s14",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "What translation gives to a language",
    "items": [
@@ -264,7 +254,6 @@ window.LESSON = {
   {
    "id": "s15",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "Behind every foreign book stands a translator",
    "items": [
@@ -277,7 +266,6 @@ window.LESSON = {
   {
    "id": "s16",
    "type": "content",
-   "reveal": true,
    "kicker": "Question One",
    "title": "The road goes both ways",
    "items": [
@@ -306,7 +294,6 @@ window.LESSON = {
   {
    "id": "s19",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "A tree that barks",
    "items": [
@@ -318,7 +305,6 @@ window.LESSON = {
   {
    "id": "s20",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "The joke is a pun",
    "teaches": [
@@ -334,7 +320,6 @@ window.LESSON = {
   {
    "id": "s21",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "One Ukrainian version",
    "items": [
@@ -363,7 +348,6 @@ window.LESSON = {
   {
    "id": "s22",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "Sense, not form",
    "teaches": [
@@ -379,7 +363,6 @@ window.LESSON = {
   {
    "id": "s23",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "A very old rule",
    "teaches": [
@@ -395,7 +378,6 @@ window.LESSON = {
   {
    "id": "s24",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "Equivalence",
    "teaches": [
@@ -422,7 +404,6 @@ window.LESSON = {
   {
    "id": "s25",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "Often the form must change",
    "teaches": [
@@ -437,7 +418,6 @@ window.LESSON = {
   {
    "id": "s26",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "Film titles: the form goes further",
    "items": [
@@ -449,7 +429,6 @@ window.LESSON = {
   {
    "id": "s27",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "Why absolute equivalence is rare",
    "teaches": [
@@ -465,7 +444,6 @@ window.LESSON = {
   {
    "id": "s28",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Two",
    "title": "A good translation is like a good move",
    "items": [
@@ -511,7 +489,6 @@ window.LESSON = {
   {
    "id": "s31",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three",
    "title": "Break a leg!",
    "items": [
@@ -537,7 +514,6 @@ window.LESSON = {
   {
    "id": "s33",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Way one",
    "title": "Literal translation",
    "teaches": [
@@ -554,7 +530,6 @@ window.LESSON = {
   {
    "id": "s34",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Way one",
    "title": "Transcoding",
    "teaches": [
@@ -570,7 +545,6 @@ window.LESSON = {
   {
    "id": "s35",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Way one",
    "title": "By sound or by letters?",
    "teaches": [
@@ -585,7 +559,6 @@ window.LESSON = {
   {
    "id": "s36",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Way one",
    "title": "A simple test",
    "teaches": [
@@ -626,7 +599,6 @@ window.LESSON = {
   {
    "id": "s37",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Way one",
    "title": "Where way one fails",
    "teaches": [
@@ -641,7 +613,6 @@ window.LESSON = {
   {
    "id": "s38",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Way one",
    "title": "Be careful with the terms",
    "items": [
@@ -652,7 +623,6 @@ window.LESSON = {
   {
    "id": "s39",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Way two",
    "title": "Verbal translation",
    "teaches": [
@@ -680,7 +650,6 @@ window.LESSON = {
   {
    "id": "s40",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Way two",
    "title": "Where way two stops",
    "items": [
@@ -692,7 +661,6 @@ window.LESSON = {
   {
    "id": "s41",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Way three",
    "title": "Word-for-word translation",
    "teaches": [
@@ -708,7 +676,6 @@ window.LESSON = {
   {
    "id": "s42",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Way three",
    "title": "…and it fails with idioms",
    "items": [
@@ -734,7 +701,6 @@ window.LESSON = {
   {
    "id": "s43",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Way four",
    "title": "Interlinear translation",
    "teaches": [
@@ -750,7 +716,6 @@ window.LESSON = {
   {
    "id": "s44",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Way four",
    "title": "Do not confuse way four with way three",
    "items": [
@@ -779,7 +744,6 @@ window.LESSON = {
   {
    "id": "s45",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Way five",
    "title": "Literary translation",
    "teaches": [
@@ -795,7 +759,6 @@ window.LESSON = {
   {
    "id": "s46",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Three · Way five",
    "title": "Literary translation needs research",
    "items": [
@@ -862,7 +825,6 @@ window.LESSON = {
   {
    "id": "s50",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four",
    "title": "Nuremberg, November 20, 1945",
    "items": [
@@ -874,7 +836,6 @@ window.LESSON = {
   {
    "id": "s51",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four",
    "title": "Behind the microphones",
    "items": [
@@ -888,7 +849,6 @@ window.LESSON = {
   {
    "id": "s52",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four",
    "title": "Written and oral",
    "teaches": [
@@ -903,7 +863,6 @@ window.LESSON = {
   {
    "id": "s53",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four",
    "title": "Two forms of interpreting",
    "teaches": [
@@ -920,7 +879,6 @@ window.LESSON = {
   {
    "id": "s54",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four",
    "title": "Two mixed kinds",
    "teaches": [
@@ -963,7 +921,6 @@ window.LESSON = {
   {
    "id": "s55",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four",
    "title": "Full and partial translation",
    "teaches": [
@@ -979,7 +936,6 @@ window.LESSON = {
   {
    "id": "s56",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four",
    "title": "Annotation and abstract",
    "teaches": [
@@ -994,7 +950,6 @@ window.LESSON = {
   {
    "id": "s57",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four",
    "title": "One article, two texts",
    "items": [
@@ -1021,7 +976,6 @@ window.LESSON = {
   {
    "id": "s58",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Four",
    "title": "Why the kind matters",
    "items": [
@@ -1051,7 +1005,6 @@ window.LESSON = {
   {
    "id": "s61",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five",
    "title": "A machine in the 1990s",
    "items": [
@@ -1063,7 +1016,6 @@ window.LESSON = {
   {
    "id": "s62",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five",
    "title": "What changed",
    "teaches": [
@@ -1095,7 +1047,6 @@ window.LESSON = {
   {
    "id": "s64",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five",
    "title": "The Christmas tree",
    "teaches": [
@@ -1110,7 +1061,6 @@ window.LESSON = {
   {
    "id": "s65",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five",
    "title": "Smooth but wrong",
    "teaches": [
@@ -1138,7 +1088,6 @@ window.LESSON = {
   {
    "id": "s66",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five",
    "title": "Machines and wordplay",
    "items": [
@@ -1151,7 +1100,6 @@ window.LESSON = {
   {
    "id": "s67",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five",
    "title": "Fluent but not faithful",
    "teaches": [
@@ -1166,7 +1114,6 @@ window.LESSON = {
   {
    "id": "s68",
    "type": "content",
-   "reveal": true,
    "kicker": "Question Five",
    "title": "What the human translator does",
    "teaches": [
@@ -1215,7 +1162,6 @@ window.LESSON = {
   {
    "id": "s71",
    "type": "content",
-   "reveal": true,
    "kicker": "Summing up",
    "title": "Five answers",
    "items": [
