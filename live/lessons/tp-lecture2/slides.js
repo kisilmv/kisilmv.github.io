@@ -215,7 +215,7 @@ window.LESSON = {
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>Paul</b>, a verse <span class=\"muted\">вірш Біблії</span><br><b>Greet one another with a holy kiss.</b></span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>Ivan Ohiienko:</b><br>Вітайте один одного святим <b>поцілунком</b>.</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>J. B. Phillips</b>, for British readers:<br>Give one another a hearty <b>handshake</b> all round.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>J. B. Phillips</b>, for British readers:<br>Give one another a hearty <b>handshake</b> all around.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>hearty</b> = warm and friendly <span class=\"muted\">щирий, сердечний</span></span>"
    ]
   },
@@ -267,8 +267,8 @@ window.LESSON = {
     "concept: test one"
    ],
    "items": [
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Someone sneezes. <span class=\"muted\">чхає</span><br><b>Bless you!</b></span>",
-    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:17px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Formal</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Dynamic</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">Благословляю тебе!<br><span class=\"muted\">a priest in a church</span></td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>Будь здоров!</b><br><span class=\"muted\">the same situation</span></td></tr></table>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Someone sneezes. <span class=\"muted\">чхає</span><br><b>Bless you!</b> <span class=\"muted\">= God bless you!</span></span>",
+    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:17px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Formal</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Dynamic</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">Хай благословить тебе Бог!<br><span class=\"muted\">a blessing in a church</span></td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>Будь здоров!</b><br><span class=\"muted\">the same situation</span></td></tr></table>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">TEST</span>Does it copy <b>how the original says it</b>, or recreate <b>how the reader reacts</b>?</span>"
    ]
   },
@@ -299,8 +299,8 @@ window.LESSON = {
    "items": [
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">FORMAL</span>when the form itself matters<br><i>a legal text · a sacred text for study</i></span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">DYNAMIC</span>when the reader must respond<br><i>an ad · a sign · a children’s book · a greeting</i></span>",
-    "<svg viewBox=\"0 0 300 98\" style=\"display:block;width:100%\" role=\"img\" aria-label=\"From formal equivalence to free adaptation\"><line x1=\"16\" y1=\"46\" x2=\"200\" y2=\"46\" stroke=\"var(--accent)\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"204\" y1=\"46\" x2=\"284\" y2=\"46\" stroke=\"var(--no)\" stroke-width=\"4\" stroke-dasharray=\"3 9\" stroke-linecap=\"round\"/><line x1=\"202\" y1=\"32\" x2=\"202\" y2=\"60\" stroke=\"var(--ink-2)\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"46\" r=\"9\" fill=\"var(--ok)\"/><circle cx=\"150\" cy=\"46\" r=\"9\" fill=\"var(--ok)\"/><circle cx=\"279\" cy=\"46\" r=\"9\" fill=\"var(--no)\"/><g font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"12\" y=\"24\">formal</text><text x=\"150\" y=\"24\" text-anchor=\"middle\">dynamic</text><text x=\"290\" y=\"24\" text-anchor=\"end\">adaptation</text></g><g font-size=\"13\" fill=\"var(--ink-2)\"><text x=\"12\" y=\"80\">a holy kiss</text><text x=\"150\" y=\"80\" text-anchor=\"middle\">a handshake</text><text x=\"290\" y=\"80\" text-anchor=\"end\">an emoji</text></g></svg>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Too many changes → a <b>free adaptation</b>.</span>"
+    "<svg viewBox=\"0 0 300 98\" style=\"display:block;width:100%\" role=\"img\" aria-label=\"From formal equivalence to free adaptation\"><line x1=\"16\" y1=\"46\" x2=\"200\" y2=\"46\" stroke=\"var(--accent)\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"204\" y1=\"46\" x2=\"284\" y2=\"46\" stroke=\"var(--no)\" stroke-width=\"4\" stroke-dasharray=\"3 9\" stroke-linecap=\"round\"/><line x1=\"202\" y1=\"32\" x2=\"202\" y2=\"60\" stroke=\"var(--ink-2)\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"46\" r=\"9\" fill=\"var(--ok)\"/><circle cx=\"150\" cy=\"46\" r=\"9\" fill=\"var(--ok)\"/><circle cx=\"279\" cy=\"46\" r=\"9\" fill=\"var(--no)\"/><g font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"12\" y=\"24\">formal</text><text x=\"150\" y=\"24\" text-anchor=\"middle\">dynamic</text><text x=\"290\" y=\"24\" text-anchor=\"end\">adaptation</text></g><g font-size=\"13\" fill=\"var(--ink-2)\"><text x=\"12\" y=\"80\">a holy kiss</text><text x=\"150\" y=\"80\" text-anchor=\"middle\">a handshake</text><text x=\"290\" y=\"80\" text-anchor=\"end\">football fans</text></g></svg>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The <b>work itself</b> changed → a <b>free adaptation</b>.</span>"
    ]
   },
   {
@@ -336,7 +336,7 @@ window.LESSON = {
    ],
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>connotative</b> <span class=\"muted\">/ˈkɑːnəteɪtɪv/</span><br>конотативна: ті самі почуття</span>",
-    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:17px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Word</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Feeling</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">slim</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">thin in an attractive way 🙂</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">skinny</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">too thin 🙁</td></tr></table>",
+    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:17px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Word</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Feeling</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">slim</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">thin in an attractive way 🙂</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">skinny</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">too thin, usually negative 🙁</td></tr></table>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">She is slim → <span style=\"color:var(--no)\">✗ Вона худа</span><br>True, but a compliment became a complaint.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">She is slim → <span style=\"color:var(--ok)\">✓ Вона струнка</span></span>"
    ]
@@ -351,7 +351,7 @@ window.LESSON = {
    ],
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>text-normative</b> <span class=\"muted\">/ˌtekst ˈnɔːrmətɪv/</span><br>текстонормативна: норма жанру</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>Keep out of reach of children</b><br><span style=\"color:var(--no)\">✗ Тримайте подалі від дітей</span><br>Clear, but not what medicine boxes say.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>Keep out of reach of children</b><br><span style=\"color:var(--no)\">✗ Тримайте там, де діти не дістануть</span><br>Clear, but not what medicine boxes say.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><span style=\"color:var(--ok)\">✓ Зберігати в недоступному для дітей місці</span><br>Ukrainian warnings usually take the <b>infinitive</b>: зберіга<b>ти</b>.</span>"
    ]
   },
@@ -377,7 +377,7 @@ window.LESSON = {
     "concept: pragmatic equivalence"
    ],
    "items": [
-    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:17px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">He is six feet tall</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\"></th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">Він на зріст шість футів.</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">exact, but who can picture it?</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>Він на зріст понад метр вісімдесят.</b></td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">the same height in units the reader knows</td></tr></table>",
+    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:17px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">He is six feet tall</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\"></th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">Він на зріст шість футів.</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">exact, but who can picture it?</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>Він на зріст понад метр вісімдесят.</b></td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">almost the same height, in units the reader knows</td></tr></table>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">DENOTATIVE</span>asks: is the <b>same thing</b> named?<br><i>a kick (drilling) → газонафтоводопрояв, not гідроудар</i></span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">PRAGMATIC</span>asks: will <b>this reader</b> understand it?</span>"
    ]
@@ -433,7 +433,7 @@ window.LESSON = {
    ],
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Usually a translation <b>cannot keep all five</b> types at once.</span>",
-    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:16.5px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Text</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">What matters most</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">a contract, a drilling report</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>denotative:</b> exact facts</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">a medicine leaflet, a user manual</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>text-normative:</b> usual formulas</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">an advertisement, a sign</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>pragmatic:</b> understand and act</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">a poem, a joke</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>formal-aesthetic:</b> the form</td></tr></table>"
+    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:16.5px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Text</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">What matters most</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">a contract, a drilling report, the doses in a medicine leaflet</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>denotative:</b> exact facts</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">a warning on a package, a user manual</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>text-normative:</b> usual formulas</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">an advertisement, a slogan</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>pragmatic:</b> understand and act</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">a poem, a joke</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>formal-aesthetic:</b> the form</td></tr></table>"
    ]
   },
   {
@@ -557,8 +557,8 @@ window.LESSON = {
    "kicker": "Question Two",
    "title": "Four sizes of a unit",
    "items": [
-    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">A WORD</span><br><i>three → три · Kyiv → Київ · oxygen → кисень</i></span>",
-    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">A PHRASE</span><br><i>Break a leg! → Хай щастить!</i></span>",
+    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">A WORD</span><br><i>three → три · Kyiv → Київ · Monday → понеділок</i></span>",
+    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">A PHRASE</span>word by word: взяти міри ✗<br><i>take measures → вжити заходів</i></span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">A SENTENCE</span><br><i>Help yourself! → Пригощайтеся!</i></span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">A TEXT</span>a pun, a poem or an advertisement: built anew as a whole</span>"
    ]
@@ -832,7 +832,7 @@ window.LESSON = {
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">They invited friends to a <b>Super Bowl party</b>.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">An American: all clear 🏈<br>Many Ukrainians: a strange word</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Вони запросили друзів на вечірку дивитися Супербоул, <b>фінал з американського футболу</b>.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Вони запросили друзів на вечірку, щоб разом подивитися Супербоул, <b>фінал чемпіонату з американського футболу</b>.</span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">TEST</span>Would the translation change if the <b>reader</b> changed?<br><i>Push: no → situational<br>Super Bowl: yes → communicative</i></span>"
    ],
    "teaches": [
@@ -912,7 +912,7 @@ window.LESSON = {
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>Your password has been changed</b>: 5 words<br><b>Пароль змінено</b>: 2 words</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><s>Your</s> password <s>has been</s> changed</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Nothing was lost: every user understands the message <b>at once</b>.</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Korunets: translation is a process of <b>constant transformations</b>.</span>"
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Korunets: translating sense units is a process of <b>constant transformations</b>.</span>"
    ]
   },
   {
@@ -927,7 +927,7 @@ window.LESSON = {
     "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>translator’s transformation</b> <span class=\"muted\">/trænzˈleɪtərz ˌtrænsfərˈmeɪʃn/</span><br>перекладацька трансформація</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">A change in the <b>form</b> of a unit, made <b>in order to keep its meaning</b>.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Not a mistake. Not a liberty. <span class=\"muted\">вільність</span></span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Some units come almost unchanged: democracy → демократія. But most sentences change <b>at least once</b>.</span>"
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Some sentences pass unchanged: Who said this yesterday? → Хто сказав це вчора? But most change <b>at least once</b>.</span>"
    ]
   },
   {
@@ -940,9 +940,9 @@ window.LESSON = {
    ],
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>inner (implicit)</b> <span class=\"muted\">/ˈɪnər, ɪmˈplɪsɪt/</span><br>внутрішня (імпліцитна)</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The structure is the same. Only the <b>meaning</b> is chosen, and it is not the most obvious one.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The structure is the same. Only the <b>meaning</b> is chosen, and it is not the one the form suggests.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">She finally <b>realized</b> her mistake.<br><span style=\"color:var(--no)\">✗ реалізувала</span><br><span style=\"color:var(--ok)\">✓ усвідомила</span></span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>icon</b> → ікона, but also зображення, портрет</span>"
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>icon</b> → ікона, but on a phone screen: <b>значок</b></span>"
    ]
   },
   {
@@ -955,8 +955,8 @@ window.LESSON = {
    ],
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>outer (explicit)</b> <span class=\"muted\">/ˈaʊtər, ɪkˈsplɪsɪt/</span><br>зовнішня (експліцитна)</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The <b>structure</b> itself changes: the number of words, their kind, the construction.<br><b>the Orkneys → Оркнейські острови</b></span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Even the sound can change:<br><b>Leicester → Лестер</b> <span class=\"muted\">phonetic</span></span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">The <b>structure</b> itself changes: the number of words, their kind, the construction.<br><b>grandparents → бабуся й дідусь</b></span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">A transcoded name is outer too: its sound is adapted.<br><b>Leicester → Лестер</b> <span class=\"muted\">phonetic</span></span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">TEST</span>Did the <b>structure</b> (or the sound) change?<br><i>no → inner · yes → outer</i></span>"
    ]
   },
@@ -1061,7 +1061,7 @@ window.LESSON = {
    "kicker": "Question Four",
    "title": "Where the border blurs",
    "items": [
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">A sentence can be <b>grammatically correct</b> and still sound like a <b>translation</b>.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">A sentence can be <b>grammatically correct</b> and still sound like a <b>translation</b>:<br>The report was written by Anna.<br><span style=\"color:var(--no)\">✗ Звіт був написаний Анною</span><br><span style=\"color:var(--ok)\">✓ Звіт написала Анна</span></span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">Then the translator’s “choice” is really a <b>duty</b> to natural Ukrainian. <span class=\"muted\">обов’язок</span></span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">HONEST RULE</span>Say which reason you see: the language or the style. Cannot decide? Explain <b>why</b> the case is near the border.</span>"
    ]
@@ -1195,7 +1195,7 @@ window.LESSON = {
    "items": [
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">EXTENSION</span>a big addition: one word → a whole phrase</span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.4\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">REDUCTION</span>a big omission: two sentences → one</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>the Orkneys → Оркнейські острови</b><br>Question Four: an <b>outer</b> transformation<br>The toolbox: an <b>addition</b></span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>на Подолі → in the Podil district of Kyiv</b><br>Question Four: an <b>outer</b> transformation<br>The toolbox: an <b>addition</b></span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">One change, two correct names.</span>"
    ]
   },
@@ -1209,7 +1209,7 @@ window.LESSON = {
    ],
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:19px;line-height:1.35\"><b>descriptive translation</b> <span class=\"muted\">/dɪˈskrɪptɪv trænzˈleɪʃn/</span><br>описовий переклад</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">No equivalent exists, so a <b>phrase explains</b> the meaning.<br>airsick → якого нудить у літаку<br>дві доби → two days and nights</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\">No equivalent exists, so a <b>phrase explains</b> the meaning.<br>airsick → якого нудить у літаку<br>Він мій кум → He is my son’s godfather</span>",
     "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:16px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Addition</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Descriptive</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">the equivalent exists; new words <b>complete</b> it</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">no equivalent; new words <b>replace</b> it</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">the Podil district of Kyiv</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">якого нудить у літаку</td></tr></table>"
    ]
   },
@@ -1299,7 +1299,7 @@ window.LESSON = {
    "id": "s68q",
    "type": "content",
    "kicker": "Question Five · The strongest case",
-   "title": "One proverb, the whole toolbox",
+   "title": "One proverb, several changes",
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>Не спитавши броду, не лізь у воду</b><br><span class=\"muted\">брід = a ford, a place to cross a river on foot</span></span>",
     "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">Which English proverb gives the same advice?</span>"
@@ -1313,7 +1313,7 @@ window.LESSON = {
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>Не спитавши броду, не лізь у воду</b><br><span class=\"muted\">брід = a ford, a place to cross a river on foot</span></span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>Look before you leap</b> <span class=\"muted\">leap = jump</span></span>",
-    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:16px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">What changed</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Name</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">a river → a jump</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>replacement</b></td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">two negatives → two positives</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>antonymic</b> translation</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">seven words → four, look… leap</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>formal-aesthetic</b> quality kept</td></tr></table>"
+    "<table class=\"gt\" style=\"width:100%;border-collapse:collapse;font-size:16px;line-height:1.32\"><tr><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">What changed</th><th style=\"text-align:left;color:var(--ink-2);font-weight:600;padding:4px;border-bottom:2px solid var(--line)\">Name</th></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">a river → a jump</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>replacement</b></td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">two negatives → two positives</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>antonymic</b> translation</td></tr><tr><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\">the rhyme броду, воду → look… leap</td><td style=\"padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top\"><b>formal-aesthetic</b> quality, by other means</td></tr></table>"
    ]
   },
   {
@@ -1365,7 +1365,7 @@ window.LESSON = {
    "title": "Five reasons: 1–4",
    "items": [
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>1</b> The versions keep <b>different things</b>: the official voice or a friendly joke.</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>2</b> A slogan is <b>one unit</b>: it need not repeat the words.</span>",
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>2</b> <i>Carry on</i> is <b>one unit</b>. On a mug, the whole slogan works as one joke.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>3</b> Different <b>readers</b>: Зберігайте for the public, роби for a friend.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.42\"><b>4</b> Some changes are close to obligatory (<b>роботу</b> is added). Most are <b>optional</b>.</span>"
    ]
