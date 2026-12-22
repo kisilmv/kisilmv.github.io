@@ -1,0 +1,198 @@
+/* ==========================================================================
+   Зимове оформлення (1 грудня — 14 січня)
+   Діє лише за наявності <html data-season="christmas"> або "new-year":
+   на головній атрибут ставить скрипт у <head>, на решті сторінок — script.js.
+   ========================================================================== */
+
+:root {
+  --winter-sky-top: #cfdfe7;
+  --winter-sky-low: #edf2f2;
+  --winter-far: #bfd2dc;
+  --winter-mid: #d5e2e8;
+  --winter-near: #e9f0f2;
+  --winter-forest: #7fa3a6;
+  --winter-tree: #1d5c57;
+  --winter-wood: #6b4f3d;
+  --winter-eave: #4c3729;
+  --winter-snow: #ffffff;
+  --winter-window: #f6b73c;
+  --winter-gold: #c58a1b;
+  --winter-berry: #a8323a;
+  --winter-garland: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 40' preserveAspectRatio='none'%3E%3Cpath d='M0 1Q120 41 240 1' fill='none' stroke='%231d5c57' stroke-width='1.5'/%3E%3Cg fill='%231d5c57'%3E%3Cpath d='M22 6h5v5h-5zM70 15h5v5h-5zM118 19h5v5h-5zM166 15h5v5h-5zM214 6h5v5h-5z'/%3E%3C/g%3E%3Cg%3E%3Cellipse cx='24.5' cy='16' rx='4' ry='6' fill='%23e0a02b'/%3E%3Cellipse cx='72.5' cy='25' rx='4' ry='6' fill='%23a8323a'/%3E%3Cellipse cx='120.5' cy='29' rx='4' ry='6' fill='%23e0a02b'/%3E%3Cellipse cx='168.5' cy='25' rx='4' ry='6' fill='%232f7f76'/%3E%3Cellipse cx='216.5' cy='16' rx='4' ry='6' fill='%23a8323a'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+:root[data-theme="dark"] {
+  --winter-sky-top: #0e1826;
+  --winter-sky-low: #1a2e45;
+  --winter-far: #22384f;
+  --winter-mid: #2c465f;
+  --winter-near: #3a566f;
+  --winter-forest: #17303a;
+  --winter-tree: #123634;
+  --winter-wood: #2b211c;
+  --winter-eave: #1a1411;
+  --winter-snow: #b9cbd9;
+  --winter-window: #ffc95c;
+  --winter-gold: #ffd27a;
+  --winter-berry: #e0626a;
+  --winter-garland: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 40' preserveAspectRatio='none'%3E%3Cpath d='M0 1Q120 41 240 1' fill='none' stroke='%23477a73' stroke-width='1.5'/%3E%3Cg fill='%23477a73'%3E%3Cpath d='M22 6h5v5h-5zM70 15h5v5h-5zM118 19h5v5h-5zM166 15h5v5h-5zM214 6h5v5h-5z'/%3E%3C/g%3E%3Cg%3E%3Cellipse cx='24.5' cy='16' rx='4' ry='6' fill='%23ffc95c'/%3E%3Cellipse cx='72.5' cy='25' rx='4' ry='6' fill='%23e0626a'/%3E%3Cellipse cx='120.5' cy='29' rx='4' ry='6' fill='%23ffc95c'/%3E%3Cellipse cx='168.5' cy='25' rx='4' ry='6' fill='%237cc4b8'/%3E%3Cellipse cx='216.5' cy='16' rx='4' ry='6' fill='%23e0626a'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Поза сезоном зимової розмітки на головній немає */
+:root:not([data-season]) .winter-only,
+:root:not([data-season="christmas"]) .winter-text--christmas,
+:root:not([data-season="new-year"]) .winter-text--new-year {
+  display: none;
+}
+
+/* --------------------------------------------------------------------------
+   Гірлянда під шапкою — на всіх сторінках, нерухома
+   -------------------------------------------------------------------------- */
+:root[data-season] #main {
+  position: relative;
+}
+
+:root[data-season] #main::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2.25rem;
+  background: var(--winter-garland) 0 0 / 13.5rem 2.25rem round no-repeat;
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   Перший екран головної: небо, сніг, краєвид
+   -------------------------------------------------------------------------- */
+:root[data-season] .hero {
+  --winter-scene-h: max(7.5rem, 13.75vw);
+  position: relative;
+  overflow: hidden;
+  padding-block: var(--space-16) calc(var(--winter-scene-h) + var(--space-4));
+  border-bottom: 0;
+  background: linear-gradient(var(--winter-sky-top), var(--winter-sky-low));
+}
+
+:root[data-season] .hero > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.winter-snowfall {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.winter-scene {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: var(--winter-scene-h);
+  pointer-events: none;
+}
+
+.winter-far { fill: var(--winter-far); }
+.winter-mid { fill: var(--winter-mid); }
+.winter-near { fill: var(--winter-near); }
+.winter-front { fill: var(--color-bg); }
+.winter-forest { fill: var(--winter-forest); }
+.winter-tree { fill: var(--winter-tree); }
+.winter-wood { fill: var(--winter-wood); }
+.winter-eave { fill: var(--winter-eave); }
+.winter-snow { fill: var(--winter-snow); }
+.winter-window { fill: var(--winter-window); }
+.winter-gold { fill: var(--winter-gold); }
+.winter-bulb-a { fill: var(--winter-window); }
+.winter-bulb-b { fill: var(--winter-berry); }
+.winter-bulb-c { fill: var(--winter-snow); }
+
+/* --------------------------------------------------------------------------
+   Привітання
+   -------------------------------------------------------------------------- */
+.winter-greeting {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+.winter-greeting-star {
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  fill: var(--winter-gold);
+}
+
+.winter-greeting-title {
+  font-family: var(--font-serif);
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  line-height: var(--lh-tight);
+  color: var(--winter-berry);
+  text-wrap: balance;
+}
+
+.winter-greeting-text {
+  margin-top: var(--space-1);
+  color: var(--color-text);
+}
+
+.winter-toggle {
+  flex: none;
+  margin-left: auto;
+}
+
+.winter-toggle[aria-pressed="false"] {
+  color: var(--color-text-muted);
+}
+
+.winter-toggle[aria-pressed="false"] .icon {
+  opacity: 0.45;
+}
+
+@media (max-width: 30rem) {
+  :root[data-season] .hero {
+    padding-top: 3.25rem;
+  }
+
+  .winter-greeting {
+    gap: var(--space-3);
+    margin-bottom: var(--space-5);
+  }
+
+  .winter-greeting-star {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .winter-greeting-text {
+    font-size: var(--fs-sm);
+    line-height: 1.45;
+  }
+}
+
+/* Без анімації перемикач снігу не потрібен: сніжинки намальовано нерухомо */
+@media (prefers-reduced-motion: reduce) {
+  .winter-toggle {
+    display: none;
+  }
+}
+
+@media print {
+  .winter-only,
+  :root[data-season] #main::before {
+    display: none;
+  }
+
+  :root[data-season] .hero {
+    padding-block: 0;
+    background: none;
+  }
+}

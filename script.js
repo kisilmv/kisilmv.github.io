@@ -3,12 +3,14 @@
 /**
  * Персональний сайт — клієнтська логіка.
  * Модулі: тема, мобільне меню, плавна прокрутка, підсвічування активного розділу,
- * фільтрація публікацій, форма зворотного зв'язку, вибір теми заняття, рік у підвалі, стан шапки.
+ * фільтрація публікацій, форма зворотного зв'язку, вибір теми заняття, рік у підвалі, стан шапки,
+ * зимове оформлення.
  */
 
 const THEME_STORAGE_KEY = 'theme';
 const THEME_COLORS = { light: '#faf8f4', dark: '#111418' };
 const DESKTOP_QUERY = '(min-width: 60em)';
+const WINTER_STYLES_URL = document.currentScript ? new URL('winter.css?v=20261222', document.currentScript.src).href : null;
 
 const storage = {
   get(key) {
@@ -504,10 +506,36 @@ function initHeaderState() {
 }
 
 /* --------------------------------------------------------------------------
+   Зимове оформлення: 1 грудня — 14 січня
+   На головній атрибут data-season уже поставив скрипт у <head>, а winter.css підключено
+   напряму; на решті сторінок стилі (гірлянда під шапкою) вантажаться лише в сезон.
+   -------------------------------------------------------------------------- */
+function initWinterSeason() {
+  const root = document.documentElement;
+  if (root.hasAttribute('data-season') || !WINTER_STYLES_URL) {
+    return;
+  }
+
+  const now = new Date();
+  const isDecember = now.getMonth() === 11;
+  const isEarlyJanuary = now.getMonth() === 0 && now.getDate() <= 14;
+  if (!isDecember && !isEarlyJanuary) {
+    return;
+  }
+
+  const styles = document.createElement('link');
+  styles.rel = 'stylesheet';
+  styles.href = WINTER_STYLES_URL;
+  document.head.append(styles);
+  root.setAttribute('data-season', isDecember ? 'christmas' : 'new-year');
+}
+
+/* --------------------------------------------------------------------------
    Ініціалізація
    -------------------------------------------------------------------------- */
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
+  initWinterSeason();
   const menu = initMobileMenu();
   initSmoothScroll(menu);
   initActiveSection();
