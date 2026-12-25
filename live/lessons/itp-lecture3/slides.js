@@ -940,7 +940,7 @@ window.LESSON = {
    "kicker": "Question Four · Takeaway",
    "title": "Takeaway",
    "items": [
-    "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">Automatic metrics compare <b>systems</b> over many sentences. They count <b>similarity, not meaning</b>.</span>",
+    "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">Automatic metrics compare <b>systems</b> over many sentences. Those that count words or letters measure <b>similarity, not meaning</b>.</span>",
     "<span class=\"tp-k\" style=\"display:block;font-size:20px;line-height:1.42\">To judge one translation, use <b>analytic evaluation</b>: error types, severity and penalty points assigned by a person.</span>"
    ],
    "id": "s086"
@@ -1260,7 +1260,7 @@ window.LESSON = {
    "kicker": "Summing Up",
    "title": "4. How we measure",
    "items": [
-    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.42\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">METRICS</span>similarity, not meaning: good for comparing <b>systems</b></span>",
+    "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.42\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">METRICS</span>good for comparing <b>systems</b>. Word and letter counts measure similarity, not meaning</span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.42\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">ANALYTIC EVALUATION</span>types, severity, penalty points: good for judging <b>one translation</b><br><i>Classic 17 points, Advanced 7. One critical error: 25.</i></span>",
     "<span class=\"rc\" style=\"display:block;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:17px;line-height:1.42\"><span style=\"display:inline-block;background:var(--accent);color:var(--surface);border-radius:8px;padding:0 8px;font-size:13px;font-weight:700;margin-right:6px\">QUALITY ESTIMATION</span>no reference; only decides where a person looks <b>first</b></span>"
    ],
