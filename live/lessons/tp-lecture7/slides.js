@@ -3,7 +3,7 @@ window.LESSON = {
  "id": "tp-lecture7",
  "title": "Lecture 7 · Modality in Translation",
  "audience": "Філологія (переклад) · 2nd year, semester 4 · B1+/B2 · Theory of Translation · lecture, group",
- "concept": "Без окремого задуму (рішення Миколи): слайди йдуть за текстом Лекції 7 — п’ять питань, підсумок, ключові терміни; між ними швидкі перевірки й переклад. Вигаданий чат лекції замінено окремими реченнями без імен і справжнім заголовком.",
+ "concept": "Без окремого задуму (рішення Миколи): слайди йдуть за текстом Лекції 7 — п’ять питань, підсумок, ключові терміни; між ними швидкі перевірки й переклад.",
  "parts": {
   "question tag": [],
   "stuck in traffic": [
@@ -338,7 +338,7 @@ window.LESSON = {
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.4\">Intel <b>may be</b> preparing to lay off 20 percent of its staff</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.4\"><span style=\"color:var(--no)\">✗ Intel готується звільнити 20 % працівників</span><br>Now it is a <b>decision</b>.</span>",
     "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.4\"><span style=\"color:var(--ok)\">✓ Intel, <b>можливо</b>, готується звільнити 20 % працівників</span><br>It is still a <b>possibility</b>.</span>",
-    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.4\">In April it was only a <b>press report</b>. In July 2025 the company itself wrote about <b>15</b> percent.</span>"
+    "<span class=\"tp-t\" style=\"display:block;font-size:18px;line-height:1.4\">Engadget was retelling a Bloomberg <b>report</b>. The company had <b>not announced</b> anything yet.</span>"
    ]
   },
   {
