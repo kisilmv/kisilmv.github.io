@@ -5,7 +5,7 @@
     "selfAuthorPrefixes": ["Кісіль", "Kisil"]
   },
   "source": "https://kisilmv.blogspot.com/p/blog-page_13.html",
-  "updated": "2026-12-19",
+  "updated": "2026-12-31",
   "types": {
     "article": "Статті у фахових виданнях і журналах",
     "conference": "Матеріали конференцій",
@@ -22,6 +22,23 @@
     "methodology": "Методика викладання англійської"
   },
   "publications": [
+    {
+      "id": "pub-72",
+      "sourceNo": 72,
+      "type": "article",
+      "marked": true,
+      "authors": ["Кісіль М. В."],
+      "title": "Відтворення ієрархії сигнальних слів в українських перекладах настанов до промислового та будівельного обладнання: модальна деформація й нормативна невизначеність",
+      "container": "Нова філологія",
+      "year": 2026,
+      "issue": "№ 104",
+      "apaNumbering": "(104)",
+      "pages": "79–89",
+      "doi": "10.26661/2414-1135-2026-104-10",
+      "url": null,
+      "language": ["uk"],
+      "topics": ["translation", "terminology"]
+    },
     {
       "id": "pub-71",
       "sourceNo": 71,
